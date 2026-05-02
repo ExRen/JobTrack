@@ -24,6 +24,10 @@ export const metadata: Metadata = {
     "Track, manage, and analyze your job applications in one place. Stay organized and land your dream job.",
   keywords: ["job tracker", "application tracker", "career", "job search"],
   manifest: "/manifest.json",
+  icons: {
+    icon: "/icons/icon-192x192.svg",
+    apple: "/icons/icon-192x192.svg",
+  },
 };
 
 export default function RootLayout({

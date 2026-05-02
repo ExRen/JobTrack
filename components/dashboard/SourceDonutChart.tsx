@@ -59,8 +59,9 @@ export function SourceDonutChart({ data }: SourceDonutChartProps) {
                 <Tooltip
                   contentStyle={{
                     borderRadius: "0.75rem",
-                    border: "1px solid hsl(var(--border))",
-                    backgroundColor: "hsl(var(--card))",
+                    border: "1px solid var(--border)",
+                    backgroundColor: "var(--card)",
+                    color: "var(--card-foreground)",
                     fontSize: "13px",
                   }}
                   formatter={(value: any, name: any) => [

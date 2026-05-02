@@ -1,8 +1,12 @@
 import { auth } from "@/lib/auth/server";
 
-export default auth.middleware({
+const neonMiddleware = auth.middleware({
   loginUrl: "/auth/sign-in",
 });
+
+export function proxy(req: any) {
+  return neonMiddleware(req);
+}
 
 export const config = {
   matcher: ["/dashboard/:path*", "/applications/:path*"],
