@@ -1,7 +1,8 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  // PWA will be configured for production only
+  reactStrictMode: true,
 };
 
 export default nextConfig;
